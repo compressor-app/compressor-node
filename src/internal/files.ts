@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { openAsBlob } from "node:fs";
+import { stat } from "node:fs/promises";
 import { basename } from "node:path";
 import { Readable } from "node:stream";
 import type { ReadableStream as WebReadableStream } from "node:stream/web";
@@ -33,6 +34,10 @@ export async function toUploadFile(file: Uploadable, filename?: string): Promise
         if (file === "") {
             throw new TypeError("upload: the file path is empty");
         }
+
+        // openAsBlob reports a missing file differently from one Node version
+        // to the next; stat fails first, with the usual ENOENT.
+        await stat(file);
 
         return { blob: await openAsBlob(file), filename: filename || basename(file) || "file" };
     }
