@@ -1,11 +1,11 @@
 # Compressor Node.js SDK
 
+[![npm](https://img.shields.io/npm/v/@compressor-app/sdk.svg)](https://www.npmjs.com/package/@compressor-app/sdk) [![CI](https://github.com/compressor-app/compressor-node/actions/workflows/ci.yml/badge.svg)](https://github.com/compressor-app/compressor-node/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 The official Node.js and TypeScript SDK for the [Compressor API](https://compressor.app/docs/api/getting-started).
 Compress, convert and resize images, video, audio, documents and other files.
 
 [Documentation](https://compressor.app/docs/api/getting-started) · [SDK guide](https://compressor.app/docs/api/sdks) · [OpenAPI description](https://compressor.app/openapi.yaml) · [API keys](https://app.compressor.app) · [Help](https://compressor.app/help)
-
-> **Status:** 0.1.0, a pre-release. It is not on npm yet, and the interface may still change before 1.0.0.
 
 ## Install
 
